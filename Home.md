@@ -1,8 +1,8 @@
 Welcome to the Full-Stack-Dev-Challenge wiki!
 
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
+[Introduction](#introduction)  
+[Statement of the Problem](#statement)  
 ...snip...    
-<a name="headers"/>
-## Headers
+<a name="introduction"/>
+## Introduction
