@@ -4,7 +4,6 @@ Welcome to the Full-Stack-Dev-Challenge wiki!
 [Introduction](#introduction)  
 [Statement of the Problem](#statement)  
 [Proposed Workflow](#proposed)  
-    
 <a name="introduction"/>
 ## Introduction
 ...snip...  
