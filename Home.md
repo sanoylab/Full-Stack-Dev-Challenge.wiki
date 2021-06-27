@@ -5,7 +5,7 @@ Welcome to the Full-Stack-Dev-Challenge wiki!
 [Statement of the problem](#emphasis)  
   
 <a name="introduction"/>
-Introduction
-Here the intro text goes here.
+## Introduction
+* Here the intro text goes here.
 
 
