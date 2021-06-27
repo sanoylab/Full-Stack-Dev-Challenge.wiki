@@ -6,6 +6,6 @@ Welcome to the Full-Stack-Dev-Challenge wiki!
   
 <a name="introduction"/>
 ## Introduction
-Here the intro text goes here.
+# Here the intro text goes here.
 
 
