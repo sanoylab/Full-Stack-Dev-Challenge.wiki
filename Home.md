@@ -6,7 +6,6 @@ Welcome to the Full-Stack-Dev-Challenge wiki!
 ...snip...    
 <a name="introduction"/>
 ## Introduction
-
-
+...snip...  
 <a name="statement"/>
 ## Statement of the Problem
